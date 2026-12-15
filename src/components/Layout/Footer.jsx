@@ -68,7 +68,7 @@ const Footer = () => {
           <p className="text-xs text-text-secondary">
             This page is open source. Feel free to explore the code on{' '}
             <a
-              href="https://github.com/briannguyen03/react_portfolio"
+              href="https://github.com/briannguyen03/website4.0"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:text-accent-hover"

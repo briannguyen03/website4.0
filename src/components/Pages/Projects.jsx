@@ -78,15 +78,17 @@ const Projects = () => {
                 <FiIcons.FiCode />
               </a>
             )}
-            <a
-              href={project.codeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 bg-secondary rounded-lg hover:bg-border transition-colors"
-              aria-label="View Code"
-            >
-              <FiIcons.FiCode />
-            </a>
+            {project.codeUrl && (
+              <a
+                href={project.codeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 bg-secondary rounded-lg hover:bg-border transition-colors"
+                aria-label="View Code"
+              >
+                <FiIcons.FiCode />
+              </a>
+            )}
           </div>
         </div>
       </div>
@@ -192,15 +194,17 @@ const Projects = () => {
                 <span>Live Demo</span>
               </a>
             )}
-            <a
-              href={project.codeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 px-4 py-3 border-2 border-accent text-accent rounded-lg hover:bg-accent hover:text-white transition-colors flex items-center justify-center space-x-2"
-            >
-              <FiIcons.FiCode />
-              <span>View Project</span>
-            </a>
+            {project.codeUrl && (
+              <a
+                href={project.codeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 px-4 py-3 border-2 border-accent text-accent rounded-lg hover:bg-accent hover:text-white transition-colors flex items-center justify-center space-x-2"
+              >
+                <FiIcons.FiCode />
+                <span>View Project</span>
+              </a>
+            )}
           </div>
         </div>
       </div>
