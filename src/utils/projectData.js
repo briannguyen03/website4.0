@@ -47,6 +47,7 @@ export const projects = [
     longDescription: "Built a Python pipeline that automates the job search process. The system uses Selenium and BeautifulSoup to scrape live listings from co-op portal, handling session authentication to bypass manual logins. Extracted roles are then processed by Deepseek's R1 model that analyzes job descriptions against a user’s specific skillset to provide compatibility scores.",
     technologies: ['Python', 'Bash', 'Web Scraping', 'HTML/CSS'],
     demoUrl: '#',
+    codeUrl: 'https://github.com/briannguyen03/lim_scraper',
     image: 'assets/lim_scraper_demo.png',
     features: [
       'Integrated runner script',
